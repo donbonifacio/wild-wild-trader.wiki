@@ -1,0 +1,11 @@
+* coordinate (x, y, county)
+* element (coordinate, type, type-data)
+  * Trader (health, hunger?, money, *skills, score, cargo)
+  * TradeOutpost (wanted-item)
+  * Mine (generated-gem)
+  * Highroad (move to another counties)
+* Cargo (*cargo-item, max-items)
+  * Item (:id) -> gems, food
+* action (move, use skill)
+* Country (*counties)
+* county (*elements)
