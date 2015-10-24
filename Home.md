@@ -26,5 +26,10 @@
  * Camp (learn skills)
 * Economy
  * More gems on cargo, biggest sell value (objective, have a cargo full of them)
+* Carts (cargo space, line of sight, hitpoints, energy)
+ * Regular
+ * Extra cargo space
+ * Extra hitpoints
+ * Extra line of sight
 
 http://opengameart.org/content/lpc-forest-tiles?destination=node/32473
